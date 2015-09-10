@@ -30,6 +30,8 @@ Run the following commands in order to install the desired pagakges:
 * `sudo apt-get -y install apache2 mysql-server mysql-client libapache2-mod-auth-mysql php5-cli php5-mysql php5 libapache2-mod-php5`
 * `sudo a2enmod auth_mysql`
 
+In the above commands, when mysql is installed, it will ask for a password. In this tutorial we use `raspberry`.
+
 # Firewall installation and configuration
 
 Install the firewall package:
