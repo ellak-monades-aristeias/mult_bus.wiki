@@ -8,9 +8,15 @@
 
 Λογισμικό (source code):
 * Δημιουργία script που θα φτιάχνει τους πινάκες της βάσης δεδομένων.
-  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/mysql_scripts/create_tables.sql]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/mysql_scripts/create_tables.sql]]
 * Δημιουργία αρχείων πηγαίου κώδικα για την ψηφοφορία ώστε να προκύψει το δημοφιλέστερο οπτικοακουστικό αρχείο κάθε κατηγορίας (ταινία, μουσική).
+  * directory : [[https://github.com/ellak-monades-aristeias/mult_bus/tree/master/src/www]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/init_theseis.sh]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/init_songs.sh]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/init_video.sh]]
 
 Οδηγίες (documentation):
 * Εγκατάσταση των παραπάνω αρχείων του λογισμικού στο raspberry pi.
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Create-the-database-tables]]
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Copy-the-php-script-to-apache]]
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Initialize-the-seats-and-the-multimedia-directory]]
