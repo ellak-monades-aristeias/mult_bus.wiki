@@ -6,3 +6,4 @@ Milestones: [[Milestones]]
 
 In order to install the mult_bus follow the steps bellow:
 1. [[Pre Installation Requirements]]
+2. [[Create the database tables]]
