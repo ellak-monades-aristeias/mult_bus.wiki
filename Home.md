@@ -3,4 +3,4 @@ Welcome to the mult_bus wiki!
 Project home page: [[https://github.com/ellak-monades-aristeias/mult_bus]]
 
 In order to install the mult_bus follow the steps bellow:
-1. [[Pre-Installation Requirements]]
+1. [[Pre Installation Requirements]]
