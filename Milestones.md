@@ -4,7 +4,7 @@
 * εγκατάστασης προ εγκατάστασης των απαραίτητων λογισμικών και πακέτων στο raspberry pi (rasbian, apache, mariadb, php).
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Pre-Installation-Requirements]]
 
-# Milsestone 3
+# Milestone 3
 
 Λογισμικό (source code):
 * Δημιουργία script που θα φτιάχνει τους πινάκες της βάσης δεδομένων.
