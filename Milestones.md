@@ -20,3 +20,15 @@
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Create-the-database-tables]]
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Copy-the-php-script-to-apache]]
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Initialize-the-seats-and-the-multimedia-directory]]
+
+# Milestone 4
+
+Λογισμικό (source code):
+* Δημιουργία αρχείων πηγαίου κώδικα για την αναπαραγωγή των δημοφιλέστερων επιλογών.
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/play_songs.sh]]
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/play_video.sh]]
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/run_mult_bus.sh]]
+
+Οδηγίες (documentation):
+* Εγκατάσταση των νέων αρχείων στο σύστημα.
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Enable-the-playback-scripts]]
