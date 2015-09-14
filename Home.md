@@ -10,4 +10,5 @@ In order to install the mult_bus follow the steps bellow:
 2. [[Create the database tables]]
 3. [[Copy the php script to apache]]
 4. [[Initialize the seats and the multimedia directory]]
+5. [[Enable the playback scripts]]
 
