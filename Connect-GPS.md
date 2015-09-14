@@ -5,10 +5,13 @@ Install gpsd:
 `sudo apt-get install gpsd gpsd-clients python-gps`
 
 Stop previus gpsd:
+
 `sudo killall gpsd`
 
-Start the daemon.
+Start the daemon:
+
 `sudo gpsd /dev/ttyUSB0 -F /var/run/gpsd.sock`
 
-Test that the gps works.
+Test that the gps works:
+
 `cgps -s`
