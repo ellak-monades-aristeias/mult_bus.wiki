@@ -24,4 +24,4 @@ In order to enable the playback after reboot, open the crontab:
 
 Put the following line:
 
-`@reboot /home/pi/Desktop/mult_bus/src/bash_scripts/run_mult_bus.sh >> /home/pi/run_mult_bus.log`
+`@reboot /bin/bash /home/pi/Desktop/mult_bus/src/bash_scripts/run_mult_bus.sh >> /home/pi/run_mult_bus.log`
