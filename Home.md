@@ -11,4 +11,5 @@ In order to install the mult_bus follow the steps bellow:
 3. [[Copy the php script to apache]]
 4. [[Initialize the seats and the multimedia directory]]
 5. [[Enable the playback scripts]]
+6. [[Connect GPS]]
 
