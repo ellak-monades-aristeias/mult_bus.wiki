@@ -26,7 +26,7 @@ The system will reboot.
 
 Run the following commands in order to install the desired pagakges:
 * `sudo apt-get update`
-* `sudo apt-get -y install iw isc-dhcp-server hostapd qrencode mpg321`
+* `sudo apt-get -y install qrencode mpg321`
 * `sudo apt-get -y install apache2 mysql-server mysql-client libapache2-mod-auth-mysql php5-cli php5-mysql php5 libapache2-mod-php5`
 * `sudo a2enmod auth_mysql`
 
