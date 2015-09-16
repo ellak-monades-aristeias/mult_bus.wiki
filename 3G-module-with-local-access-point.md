@@ -98,3 +98,32 @@ Start the services:
     #sudo ifconfig wlan0 192.168.255.254 netmask 255.255.0.0
     sudo service isc-dhcp-server restart
     sudo service hostapd restart
+
+##Forward packets from the access point to the 3g module
+
+Edit the file `/etc/sysctl.conf`. Change the line with `net.ipv4.ip_forward` to the following:
+
+    net.ipv4.ip_forward=1
+
+The above will take affect after a reboot. In order to take affect immediately, run:
+
+    sudo bash -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
+
+In order to forward the packets, we use the iptables command:
+
+    sudo iptables -t nat -A POSTROUTING -o ppp0 -j MASQUERADE
+    sudo iptables -A FORWARD -i ppp0 -o wlan0 -m state --state RELATED,ESTABLISHED -j ACCEPT
+    sudo iptables -A FORWARD -i wlan0 -o ppp0 -j ACCEPT
+
+##Make the above configuration start during boot.
+
+Edit the file `/etc/rc.local`, or place the commands bellow in a file that will be run on startup. Add the lines:
+
+    sudo wvdial Defaults &
+    sudo ifconfig wlan0 192.168.255.254 netmask 255.255.0.0
+    sudo service isc-dhcp-server restart
+    sudo service hostapd restart
+    sudo bash -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
+    sudo iptables -t nat -A POSTROUTING -o ppp0 -j MASQUERADE
+    sudo iptables -A FORWARD -i ppp0 -o wlan0 -m state --state RELATED,ESTABLISHED -j ACCEPT
+    sudo iptables -A FORWARD -i wlan0 -o ppp0 -j ACCEPT
