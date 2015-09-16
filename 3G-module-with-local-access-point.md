@@ -1,6 +1,6 @@
 #How to create a local access point which will be connected to the internet through a 3G module
 
-#Connect the 3G module
+##Connect the 3G module
 
 Install some packages:
 
@@ -32,3 +32,69 @@ Start the wvdial
 `sudo wvdial Defaults &`
 
 This will create a network interface with name `ppp0`.
+
+##Create the access point
+
+Install the software:
+
+`sudo apt-get -y intall iw isc-dhcp-server hostapd`
+
+Edit the file `/etc/network/interfaces`. Replace the section indicated by wlan0 with the following:
+
+    auto wlan0
+    allow-hotplug wlan0
+    iface wlan0 inet static
+    address 192.168.255.254
+    netmask 255.255.0.0
+
+Edit the file `/etc/dhcp/dhcpd.conf`. Replace everything with the following:
+
+    ddns-update-style none;
+    authoritative;
+    log-facility local7;
+    subnet 192.168.0.0 netmask 255.255.0.0 {
+      range 192.168.0.1 192.168.255.253;
+      option broadcast-address 192.168.255.255;
+      option routers 192.168.255.254;
+      default-lease-time 600;
+      max-lease-time 7200;
+      option domain-name "local";
+      option domain-name-servers 8.8.8.8, 8.8.4.4;
+    }
+
+Edit the file `/etc/default/isc-dhcp-server`. Replace everything with the following:
+
+    INTERFACES="wlan0"
+
+Edit the file `/etc/hostapd/hostapd.conf`. Change the `LEOFOREIO` and `leoforeio` entries, if needed. Replace everything with the following:
+
+    interface=wlan0
+    driver=nl80211
+    ssid=LEOFOREIO
+    hw_mode=g
+    channel=6
+    macaddr_acl=0
+    auth_algs=1
+    ignore_broadcast_ssid=0
+    wpa=2
+    wpa_passphrase=leoforeio
+    wpa_key_mgmt=WPA-PSK
+    wpa_pairwise=TKIP
+    rsn_pairwise=CCMP
+
+Edit the file `/etc/default/hostapd`. Replace everything with:
+
+    DAEMON_CONF="/etc/hostapd/hostapd.conf"
+
+Stop these services from booting during the boot sequence:
+
+    sudo update-rc.d -f hostapd remove
+    sudo update-rc.d -f isc-dhcp-server remove
+
+Start the services:
+
+    sudo service networking restart
+    # or
+    #sudo ifconfig wlan0 192.168.255.254 netmask 255.255.0.0
+    sudo service isc-dhcp-server restart
+    sudo service hostapd restart
