@@ -32,3 +32,9 @@
 Οδηγίες (documentation):
 * Εγκατάσταση των νέων αρχείων στο σύστημα.
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Enable-the-playback-scripts]]
+
+# Milestone 5
+
+Οδηγίες (documentation):
+* Σύνδεσης του raspberry pi με το 3g module. Σύνδεσης με το wifi usb. Δημιουργία τοπικού δικτύου μέσω του wifi usb. Προώθηση των πακέτων ip από το wifi στό 3g module.
+  *  [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/3G-module-with-local-access-point]]
