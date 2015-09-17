@@ -4,7 +4,7 @@ Install gpsd:
 
 `sudo apt-get install gpsd gpsd-clients python-gps`
 
-Stop previus gpsd:
+Stop previous gpsd:
 
 `sudo killall gpsd`
 
