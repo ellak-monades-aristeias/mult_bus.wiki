@@ -4,6 +4,10 @@ Install gpsd:
 
 `sudo apt-get install gpsd gpsd-clients python-gps`
 
+Stop `gpsd` form running at boot time:
+
+`sudo update-rc.d gpsd remove`
+
 Stop previous gpsd:
 
 `sudo killall gpsd`
