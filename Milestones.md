@@ -49,3 +49,12 @@
 * Σύνδεσης του raspberry pi με το gps module.
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Connect-GPS]]
 
+# Milestone 7
+
+Λογισμικό (source code):
+* Δημιουργία αρχείων πηγαίου κώδικα για την εμφάνιση της τοποθεσίας του λεωφορείου στον χάρτη, και στους επιβάτες και σε ανθρώπους εκτός λεωφορείου.
+  * directory: [[https://github.com/ellak-monades-aristeias/mult_bus/tree/master/src/php_scripts]]
+
+Οδηγίες (documentation):
+* Εγκατάσταση των νέων αρχείων στο σύστημα.
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Create-a-server-that-will-store-the-GPS-coordinates]]
