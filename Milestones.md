@@ -25,9 +25,9 @@
 
 Λογισμικό (source code):
 * Δημιουργία αρχείων πηγαίου κώδικα για την αναπαραγωγή των δημοφιλέστερων επιλογών.
-  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/play_songs.sh]]
-  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/play_video.sh]]
-  * [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/run_mult_bus.sh]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/play_songs.sh]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/play_video.sh]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/bash_scripts/run_mult_bus.sh]]
 
 Οδηγίες (documentation):
 * Εγκατάσταση των νέων αρχείων στο σύστημα.
@@ -38,3 +38,14 @@
 Οδηγίες (documentation):
 * Σύνδεσης του raspberry pi με το 3g module. Σύνδεσης με το wifi usb. Δημιουργία τοπικού δικτύου μέσω του wifi usb. Προώθηση των πακέτων ip από το wifi στό 3g module.
   *  [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/3G-module-with-local-access-point]]
+
+# Milestone 6
+
+Λογισμό(source code):
+* Δημιουργία αρχείων πηγαίου κώδικα για την ανάγνωση των gps συντεταγμένων.
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/python_scripts/read_and_send_gps.py]]
+
+Οδηγίες (documentation):
+* Σύνδεσης του raspberry pi με το gps module.
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Connect-GPS]]
+
