@@ -19,3 +19,7 @@ Start the daemon:
 Test that the gps works:
 
 `cgps -s`
+
+If you want to start the gpsd automatically at boot time, add to `/etc/rc.local`:
+
+`sudo gpsd /dev/ttyUSB0 -F /var/run/gpsd.sock`
