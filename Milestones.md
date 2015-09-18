@@ -53,7 +53,11 @@
 
 Λογισμικό (source code):
 * Δημιουργία αρχείων πηγαίου κώδικα για την εμφάνιση της τοποθεσίας του λεωφορείου στον χάρτη, και στους επιβάτες και σε ανθρώπους εκτός λεωφορείου.
-  * directory: [[https://github.com/ellak-monades-aristeias/mult_bus/tree/master/src/php_scripts]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/config.php]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/index.php]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/insert.php]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/list.php]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/map.php]]
   * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/mysql_scripts/create_tables_opeshift.sql]]
 
 Οδηγίες (documentation):
