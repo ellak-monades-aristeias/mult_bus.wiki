@@ -6,7 +6,12 @@ First, open phpmyadmin and submit the sql statments which are located in the fil
 
 Then, open the `bus` database and add a new user with a password. In what follows we use `id=1`, `pass=1234`.
 
-Afterwards, copy the files which are located in the directory [[https://github.com/ellak-monades-aristeias/mult_bus/tree/master/src/php_scripts]] to the openshift root directory.
+Afterwards, copy the files below to the openshift root directory:
+* [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/config.php]]
+* [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/index.php]]
+* [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/insert.php]]
+* [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/list.php]]
+* [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/map.php]]
 
 Then, copy the file [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/python_scripts/read_and_send_gps.py]]. Edit the following lines of the script, in order to match your desired values:
 
