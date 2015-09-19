@@ -64,7 +64,13 @@
 * Εγκατάσταση των νέων αρχείων στο σύστημα.
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Create-a-server-that-will-store-the-GPS-coordinates]]
 
-#Milestone 9
+# Milsestone 8
+
+Λογισμικό (source code):
+* Δημιουργία αρχείων πηγαίου κώδικα για την σύνδεση με  ιστοσελίδες κοινωνικής δικτύωσης.
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/www/index.php]]
+
+# Milestone 9
 
 Λογισμικό (source code):
 * Δημιουργία αρχείων πηγαίου κώδικα για την παρουσίαση πληροφοριών για σημεία ενδιαφέροντος που είναι κοντά στο σημείο που βρίσκεται το λεωφορείο.
