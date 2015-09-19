@@ -63,3 +63,18 @@
 Οδηγίες (documentation):
 * Εγκατάσταση των νέων αρχείων στο σύστημα.
   * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Create-a-server-that-will-store-the-GPS-coordinates]]
+
+#Milestone 9
+
+Λογισμικό (source code):
+* Δημιουργία αρχείων πηγαίου κώδικα για την παρουσίαση πληροφοριών για σημεία ενδιαφέροντος που είναι κοντά στο σημείο που βρίσκεται το λεωφορείο.
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/map.php]]
+* Δημιουργία αρχείων πηγαίου κώδικα για την ανάκτηση των πληροφοριών από κεντρικό server.
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/insert_place.php]] 
+* Δημιουργία κεντρικού server όπου θα μπορούν να εισάγουν πληροφορίες διάφοροι φορείς για σημεία ενδιαφέροντος.
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/php_scripts/delete_place.php]]
+  * file: [[https://github.com/ellak-monades-aristeias/mult_bus/blob/master/src/mysql_scripts/create_tables_opeshift2.sql]]
+
+Οδηγίες (documentation):
+* Εγκατάσταση των νέων αρχείων στο σύστημα.
+  * [[https://github.com/ellak-monades-aristeias/mult_bus/wiki/Create-the-scripts-that-will-show-info-around-the-bus]]
