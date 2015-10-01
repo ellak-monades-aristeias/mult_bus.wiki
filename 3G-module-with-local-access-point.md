@@ -37,7 +37,7 @@ This will create a network interface with name `ppp0`.
 
 Install the software:
 
-`sudo apt-get -y intall iw isc-dhcp-server hostapd`
+`sudo apt-get -y install iw isc-dhcp-server hostapd`
 
 Edit the file `/etc/network/interfaces`. Replace the section indicated by wlan0 with the following:
 
